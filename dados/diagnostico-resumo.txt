@@ -1,6 +1,15 @@
-Resumos — 2026-12-16T19:47:13.861Z
+Resumos — 2026-12-17T16:19:54.153Z
 provedor: gemini (habilitado: true)
 modelo: (padrão do provedor)
 cards: 1
 origem: {"resumo da matéria":1}
-falhas do modelo: nenhuma
+falhas do modelo:
+  Gemini HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  This operation was aborted
