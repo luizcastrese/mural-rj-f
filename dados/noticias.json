@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T20:46:20.957Z",
+  "atualizadoEm": "2026-12-31T17:42:46.812Z",
   "total": 1,
-  "totalComRepetidas": 134,
+  "totalComRepetidas": 142,
   "comResumo": 1,
   "categorias": [
     {
@@ -50,9 +50,8 @@
     },
     {
       "nome": "Falências decretadas",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 429"
+      "ok": true,
+      "itens": 100
     },
     {
       "nome": "Planos e assembleias",
@@ -142,6 +141,44 @@
   ],
   "noticias": [
     {
+      "titulo": "Inter prepara pedido de recuperação judicial para início da gestão Roberto Melo",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcy1lbW1uV1JQWVNvd2lBaFJkLU1aT1pRX0FxOGNsZlV2aGpuTW1FSG1OOUlMTWFqYm1LcXhRZi1pVVFmdkluQ0tuU3Nad2NxUVh6VGpfNVYyMTczZ2ozU01tTWt2bUhSc19TSVNOWmllMmVjQnctQWVNUENpLTlOLWdHaHN5c1FlSFR5a2xmOG9iVDlWSzVfM2pYV1BQVXNJRkRQLUw1MExYZw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Portal Somos Colorados",
+      "data": "2026-12-31T14:42:54.000Z",
+      "categoria": "novas-rjs",
+      "etiquetas": [],
+      "pontuacao": 12,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g0",
+      "principal": true,
+      "cobertura": 2,
+      "tambemEm": [
+        "Correio do Povo"
+      ],
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Inter prepara pedido de recuperação judicial nos primeiros dias da gestão Melo",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzZXYXpSbFJJeWw2TDBKNWNvNHFaaVpXa2RiVXk2S3l6Z3Q0c0lieUhMR0pxbVVlUzBtYzhBdHNkWDNGLUgzSW9KRFZhTmMyZVFPVUNPT3hKekR1ajNUbmJTaXdOa3Y0QmttaGc5cFJlOWl2Nl81bktGVmx0NGtPam9wR3ZjNjdMaFJuRkFsZG50NGZDcGE4QzNaUDFIUmZZUk05eUtkMkZtTThrT09pMjNLV0NWSE5RVTNwTGlEc2tzbEN0eU9xSzBsUUQtVUxDcmc?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Correio do Povo",
+      "data": "2026-12-31T13:04:51.000Z",
+      "categoria": "novas-rjs",
+      "etiquetas": [],
+      "pontuacao": 12,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g0",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
       "titulo": "De Casas Bahia a Habib's: veja as empresas que entraram em recuperação judicial em 2026",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0lLNHpxampIYTRNR2dTeXBTT21KVTl3Yk9RLWxlSkViempJZnZndTZxZTNRWFl1emVtWFc0eF9MdVI2YWJXQW9UNm9MOWFvc29Icm0xcXpma0I3SzlKdTdleGJiRWxCQUFkbU5fVGpwczFTYmI0bkRUa1dIcGZEQWI3VWMxdEVnZ2h4RTRncWlpWnFGci1RbW0wbWM3ek1fSUl3RXlmU2ZsMEh4Y2ZyZ09mLXRxWDhGY2s1Zw?oc=5",
       "resumo": "",
@@ -151,8 +188,8 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g0",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g1",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -170,8 +207,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g1",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g2",
       "principal": false
     },
     {
@@ -186,8 +223,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g1",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g2",
       "principal": false
     },
     {
@@ -203,32 +240,13 @@
       ],
       "pontuacao": 11,
       "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g1",
+      "grupo": "g2",
       "principal": true,
       "cobertura": 3,
       "tambemEm": [
         "SA+ Ecossistema de Varejo",
         "Times Brasil | CNBC"
       ],
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Juiz prorroga blindagem de construtora em recuperação judicial",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGxCd3lLSElqQUJ1TkxZb3d1Z2Qxa0tMeUtBSUVqemJRNW00RFhmQnlzd3VoV3BpQVlzZ2t4X0N2UzQzUFNJcldrVTRPRHpmYXJPVGJNcE5yaUY1SXQxTS1BY21hbmFmcGVWY05OT0lFbjloZktLeUl5Tks4SFEwSnloaVpaNTg3ZDUyVzFwX0F5ZWxsWlJ0QUtUblpVMHcxLTkzSXFZMGVGb283NjlQS0FVSC05bWtI?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Ponto na Curva",
-      "data": "2026-12-29T18:55:00.000Z",
-      "categoria": "novas-rjs",
-      "etiquetas": [
-        "Stay period"
-      ],
-      "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g2",
-      "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -246,7 +264,7 @@
         "Crédito trabalhista"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g3",
       "principal": true,
       "versaoResumo": 11,
@@ -283,7 +301,7 @@
         "AGC"
       ],
       "pontuacao": 17,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g5",
       "principal": true,
       "versaoResumo": 11,
@@ -302,7 +320,7 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g6",
       "principal": true,
       "versaoResumo": 11,
@@ -320,7 +338,7 @@
       "etiquetas": [],
       "pontuacao": 14,
       "coletadoEm": "2026-12-26T16:01:43.546Z",
-      "grupo": "g0",
+      "grupo": "g1",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -340,7 +358,7 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g7",
       "principal": true,
       "versaoResumo": 11,
@@ -357,13 +375,9 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g8",
       "principal": true,
-      "cobertura": 2,
-      "tambemEm": [
-        "Poder360"
-      ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -395,63 +409,12 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g10",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
-    },
-    {
-      "titulo": "STJ pressiona o planejamento de empresas em recuperação judicial",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0pfSnFVVkZJTFZDdnVRVk11bUUxOERqal9OS0N6ckowN25Ybm1ibWtCU0JDZXlVSlgwMEdNelVZZUZjR1pjT3hxckFvX0NoUkpob1BEX0RBbWFXVlB4aTQ3UW51d0dyQUFUNmM4ek1aYk41MUNOd0t5M3NVR3BjOER2Tm1RVmhQU1laZ3hYVUdkOTFkc1RqYTk5Q2NwMmdqSURZcTF1eVpQZw?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "O Brasilianista",
-      "data": "2026-12-22T21:00:00.000Z",
-      "categoria": "jurisprudencia",
-      "etiquetas": [
-        "STJ"
-      ],
-      "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g11",
-      "principal": true,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Casas Bahia (BHIA3) apresenta plano de recuperação judicial e fecha 299 lojas",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03dk9hZW0tcWQzc284Ym9TRUMxcGZyNDJ3MVpRS05qU2VWYll0dWhubmw2RS1aZ3hjX1ZsOE8xdjF3SURHdnpYekF3eUEzS2lCSXlIeXNCSmQyd0R5cTFXb1BURmtJUnBqZDJoazFxYk5OajFnaTNFbHJpWndqUmc?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Safra",
-      "data": "2026-12-22T17:45:56.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano"
-      ],
-      "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g12",
-      "principal": false
-    },
-    {
-      "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar dívida de R$17,3 bilhões",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm4zbWs3OW5veUZITUlIbi1wV0VaZ1dwNzUxSUprMHdSczdxOUxWVUJUbFRrV3NGRm4zbjNjanViLUtUc2J1VFlqN3ZKTi0wOXF3YnF4N3hzWHp5WXB4VjRQUDNqamI3QnhXc1NfOERlQXZ4NzI3b3R5Q3F3NldidVUwVXhBSWgtaTJfa0NGcThZWVJBZGczeXlsSll0aDJsaDhiNl9ydDRwMWhfOGNyS2EtRHdZWmd2WlI3aVh2Vl9lclhSOGpQUFRLMnU1cUJfLWFsU3hzWmxWelhBSVZHdTNMc9IB8gFBVV95cUxPM3lINDRnaF9wUnF4Z3JOLS1YOHExOGtkbXZUaGNKWXh0dFFXWDBFMnlleWJxdEVMV3lKMkdGVERvNjVHVDZXSVZZVThNOWhZX0NqTV94RUlBS2d5b3gwQXJKaTh6cksxYWpxaDQ4el9UU3QyZGk3TXZtMG5NX2J1ZDRxODk5T3c2NWRHazBjbjdXOFdDTnBPaXdMM1hBWFJQcms2dEhMd3EyeGY4UW9ELUF0dVliS0w3N0wzU3RRWjR0eFdFR2UyOUhCY1l2SDlmc2JaVTZocWtneXlaT196M2JuM1BWTWh3NjZYVW5aU1czZw?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "O GLOBO",
-      "data": "2026-12-22T17:32:06.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano"
-      ],
-      "pontuacao": 16,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g12",
-      "principal": false
     },
     {
       "titulo": "Grupo Casas Bahia apresenta plano de recuperação judicial para reestruturar dívidas",
@@ -465,8 +428,8 @@
         "Plano"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g12",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
       "principal": false
     },
     {
@@ -482,23 +445,7 @@
       ],
       "pontuacao": 19,
       "coletadoEm": "2026-12-22T17:24:28.580Z",
-      "grupo": "g12",
-      "principal": false
-    },
-    {
-      "titulo": "Raízen (RAIZ55): S&P eleva ratings após saída da recuperação extrajudicial; veja",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazAwck55cmYyNy1qTjdmQ2pfc3BmaXE1X05Uc0JqVkFTV09OOG8yaHZoVFQxOXVWUGtBUmZsdHUtLUpxV1lHV1BEV0xpdFVBNV9xNktvU0xIN0ZTMTVrZERZem1pX2lIRXlKdnJpU08wQWRSQVpSV2pkTVFjcVJJSnRYRU92ZkoxWm92RGxZazBzNm1RSUd2bjJDZk5zTTNTSHVYRWh1RXlZYTBLX1dDcw?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Money Times",
-      "data": "2026-12-22T13:05:00.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
+      "grupo": "g11",
       "principal": false
     },
     {
@@ -514,7 +461,7 @@
       ],
       "pontuacao": 9,
       "coletadoEm": "2026-12-22T17:24:28.580Z",
-      "grupo": "g13",
+      "grupo": "g12",
       "principal": true,
       "cobertura": 8,
       "tambemEm": [
@@ -543,16 +490,16 @@
       ],
       "pontuacao": 23,
       "coletadoEm": "2026-12-22T17:24:28.580Z",
-      "grupo": "g12",
+      "grupo": "g11",
       "principal": true,
       "cobertura": 10,
       "tambemEm": [
-        "Safra",
-        "O GLOBO",
         "ADVFN",
         "G1 Economia",
         "ISTOÉ DINHEIRO",
         "Valor Econômico",
+        "Safra",
+        "O GLOBO",
         "InfoMoney",
         "Times Brasil | CNBC"
       ],
@@ -570,8 +517,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g12",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
       "principal": false
     },
     {
@@ -587,23 +534,7 @@
       ],
       "pontuacao": 18,
       "coletadoEm": "2026-12-22T17:24:28.580Z",
-      "grupo": "g12",
-      "principal": false
-    },
-    {
-      "titulo": "Casas Bahia apresenta plano de recuperação judicial para reestruturar dívidas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUdsYnVkUGdNcFpuZmtTVnJJbW9TZ3hQSm5VbkliMlRySlR1M2N6a0Y4YkJQd291eUp0ZG9zY2FmQzhpLVFxYzAtclFoM0pzZEUwWFdjN2ZEY1RyWFpBZWFZaDdUbU92QnNoYlBRUFJKaWpvUmM0NUZvSDA2ZE4wZE15WW5Nc3kzQ05mNTNyVkdmdW5wVlBnQXJHSHRzTlJfUi1PVkgxdnVqQUZQRFRVMW5ZaGd2THPSAbwBQVVfeXFMTndwcTdPdzQ0YWQ1c2FDRHZER3RKSHNGeV94TXhGQWY4N1hwdWVxWTJzUTBNeWJ4NlBxRkU5UG12aHZsUFUxZTFRVTFLMnkzZ0hqNFdLSERzOTFTQzQ3RVJqbjFKTFNoT1EzM3JSMXRmeFlZZUh2YXJmdUJXdHFKdWRpTVIzVG1OWF81RDQyU0IwZHF5dEcxYnp0UFJKd01HVTBTcFo2SWlpZE5Rcm00S3FZeHdHbjJ2RkZDTEc?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "InfoMoney",
-      "data": "2026-12-22T11:17:35.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano"
-      ],
-      "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g12",
+      "grupo": "g11",
       "principal": false
     },
     {
@@ -616,29 +547,60 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g14",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g13",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
     },
     {
-      "titulo": "Diários Associados pedem recuperação judicial com dívida de R$ 313,5 mi",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUkFGRXNLS2h6MzIySlI2ZEhDN2lXMXFOcUFjRjUzQ1NNbXljMnowQmlYME91a01LUXlocFRFdVpKVEdtOWtKUVMtdnVhbWpFWEpfbGNaak9RbUV5SXFiemxDMVQtRVFiR01iT1drZGF6Zno1SUwxeXRXYnRsaTNjYTZFOVc4YXNQa0VSU2RzVDItc25mejVJYjIweWZ5SC16LUROemY5c0tSTzZZaThF?oc=5",
+      "titulo": "Casas Bahia (BHIA3) apresenta plano de recuperação judicial e fecha 299 lojas",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03dk9hZW0tcWQzc284Ym9TRUMxcGZyNDJ3MVpRS05qU2VWYll0dWhubmw2RS1aZ3hjX1ZsOE8xdjF3SURHdnpYekF3eUEzS2lCSXlIeXNCSmQyd0R5cTFXb1BURmtJUnBqZDJoazFxYk5OajFnaTNFbHJpWndqUmc?oc=5",
       "resumo": "",
       "resumoFonte": null,
-      "veiculo": "Poder360",
+      "veiculo": "Safra",
       "data": "2026-12-22T08:00:00.000Z",
       "categoria": "mercado",
-      "etiquetas": [],
-      "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g8",
-      "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 14,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
+      "principal": false
+    },
+    {
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar dívida de R$17,3 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm4zbWs3OW5veUZITUlIbi1wV0VaZ1dwNzUxSUprMHdSczdxOUxWVUJUbFRrV3NGRm4zbjNjanViLUtUc2J1VFlqN3ZKTi0wOXF3YnF4N3hzWHp5WXB4VjRQUDNqamI3QnhXc1NfOERlQXZ4NzI3b3R5Q3F3NldidVUwVXhBSWgtaTJfa0NGcThZWVJBZGczeXlsSll0aDJsaDhiNl9ydDRwMWhfOGNyS2EtRHdZWmd2WlI3aVh2Vl9lclhSOGpQUFRLMnU1cUJfLWFsU3hzWmxWelhBSVZHdTNMc9IB8gFBVV95cUxPM3lINDRnaF9wUnF4Z3JOLS1YOHExOGtkbXZUaGNKWXh0dFFXWDBFMnlleWJxdEVMV3lKMkdGVERvNjVHVDZXSVZZVThNOWhZX0NqTV94RUlBS2d5b3gwQXJKaTh6cksxYWpxaDQ4el9UU3QyZGk3TXZtMG5NX2J1ZDRxODk5T3c2NWRHazBjbjdXOFdDTnBPaXdMM1hBWFJQcms2dEhMd3EyeGY4UW9ELUF0dVliS0w3N0wzU3RRWjR0eFdFR2UyOUhCY1l2SDlmc2JaVTZocWtneXlaT196M2JuM1BWTWh3NjZYVW5aU1czZw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "O GLOBO",
+      "data": "2026-12-22T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 16,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
+      "principal": false
+    },
+    {
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial para reestruturar dívidas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUdsYnVkUGdNcFpuZmtTVnJJbW9TZ3hQSm5VbkliMlRySlR1M2N6a0Y4YkJQd291eUp0ZG9zY2FmQzhpLVFxYzAtclFoM0pzZEUwWFdjN2ZEY1RyWFpBZWFZaDdUbU92QnNoYlBRUFJKaWpvUmM0NUZvSDA2ZE4wZE15WW5Nc3kzQ05mNTNyVkdmdW5wVlBnQXJHSHRzTlJfUi1PVkgxdnVqQUZQRFRVMW5ZaGd2THPSAbwBQVVfeXFMTndwcTdPdzQ0YWQ1c2FDRHZER3RKSHNGeV94TXhGQWY4N1hwdWVxWTJzUTBNeWJ4NlBxRkU5UG12aHZsUFUxZTFRVTFLMnkzZ0hqNFdLSERzOTFTQzQ3RVJqbjFKTFNoT1EzM3JSMXRmeFlZZUh2YXJmdUJXdHFKdWRpTVIzVG1OWF81RDQyU0IwZHF5dEcxYnp0UFJKd01HVTBTcFo2SWlpZE5Rcm00S3FZeHdHbjJ2RkZDTEc?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "InfoMoney",
+      "data": "2026-12-22T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 14,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
+      "principal": false
     },
     {
       "titulo": "Casas Bahia apresenta plano de recuperação judicial com conversão de dívidas em ações",
@@ -652,7 +614,23 @@
         "Plano"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g11",
+      "principal": false
+    },
+    {
+      "titulo": "Raízen (RAIZ55): S&P eleva ratings após saída da recuperação extrajudicial; veja",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazAwck55cmYyNy1qTjdmQ2pfc3BmaXE1X05Uc0JqVkFTV09OOG8yaHZoVFQxOXVWUGtBUmZsdHUtLUpxV1lHV1BEV0xpdFVBNV9xNktvU0xIN0ZTMTVrZERZem1pX2lIRXlKdnJpU08wQWRSQVpSV2pkTVFjcVJJSnRYRU92ZkoxWm92RGxZazBzNm1RSUd2bjJDZk5zTTNTSHVYRWh1RXlZYTBLX1dDcw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Money Times",
+      "data": "2026-12-22T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g12",
       "principal": false
     },
@@ -669,7 +647,7 @@
       ],
       "pontuacao": 17,
       "coletadoEm": "2026-12-21T19:40:38.860Z",
-      "grupo": "g12",
+      "grupo": "g11",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -685,8 +663,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g15",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g14",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -704,8 +682,8 @@
         "Plano"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g16",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g15",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -723,28 +701,12 @@
         "STJ"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g17",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g16",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
-    },
-    {
-      "titulo": "Braskem tem 30 dias para formalizar plano definitivo de recuperação extrajudicial",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjF6VWZCdGRVVVR5bWhibUJjTGRnMWFlTlRMc01udW9xZ2Vud29LVlRtOEF2b0VobFM4MUhqdnlmRFJuQnVmUlRTU0pkeDlscTN5V0tXckVfSVREOFF0ekgtOWJhZEgwOTB3MXZsSHBPekJvWnBIUno0NVd1OHVCQW5IRHZCZW5ZczRxcER3SFk1bjVXVXdLOW81d0k2WGtFakpfdHgzbWl4T3lTMWNOb092NVNLRk11OWJsU21kYXd3ZkVGZDZlX184bzh2TVUzS28xV1FfdTl3dw?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "UOL Economia",
-      "data": "2026-12-18T18:37:15.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g18",
-      "principal": false
     },
     {
       "titulo": "Raízen anuncia conclusão da recuperação extrajudicial após renegociar R$ 65,1 bilhões em dívidas",
@@ -758,13 +720,9 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g19",
-      "principal": true,
-      "cobertura": 2,
-      "tambemEm": [
-        "Estadão"
-      ],
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g17",
+      "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -782,7 +740,7 @@
       ],
       "pontuacao": 5,
       "coletadoEm": "2026-12-19T15:22:05.655Z",
-      "grupo": "g13",
+      "grupo": "g12",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -816,7 +774,7 @@
       ],
       "pontuacao": 14,
       "coletadoEm": "2026-12-18T16:03:41.922Z",
-      "grupo": "g20",
+      "grupo": "g18",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -838,8 +796,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g12",
       "principal": false
     },
     {
@@ -853,7 +811,7 @@
       "etiquetas": [],
       "pontuacao": 14,
       "coletadoEm": "2026-12-18T16:03:41.922Z",
-      "grupo": "g21",
+      "grupo": "g19",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -875,8 +833,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g20",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g18",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -892,8 +850,8 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 19,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g22",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g20",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -909,8 +867,8 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g23",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g21",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -928,8 +886,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 9,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g12",
       "principal": false
     },
     {
@@ -944,8 +902,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g12",
       "principal": false
     },
     {
@@ -960,8 +918,40 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g12",
+      "principal": false
+    },
+    {
+      "titulo": "Braskem tem 30 dias para formalizar plano definitivo de recuperação extrajudicial",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjF6VWZCdGRVVVR5bWhibUJjTGRnMWFlTlRMc01udW9xZ2Vud29LVlRtOEF2b0VobFM4MUhqdnlmRFJuQnVmUlRTU0pkeDlscTN5V0tXckVfSVREOFF0ekgtOWJhZEgwOTB3MXZsSHBPekJvWnBIUno0NVd1OHVCQW5IRHZCZW5ZczRxcER3SFk1bjVXVXdLOW81d0k2WGtFakpfdHgzbWl4T3lTMWNOb092NVNLRk11OWJsU21kYXd3ZkVGZDZlX184bzh2TVUzS28xV1FfdTl3dw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "UOL Economia",
+      "data": "2026-12-18T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g22",
+      "principal": false
+    },
+    {
+      "titulo": "Raízen conclui recuperação extrajudicial após aumento de capital e renegociação de dívidas",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2hzNE5XTzBBcmI3bUUxRmR0WDJlbDB2dFdPSzJaZHYxbWdoUWFhenlnUVMtSkJBSU1YS0xoSERyMS14S3ZCVGtBdnhFTDNFQ1k1dnEtNDdhSnk0RjdfeGlGNjYtbHBBMHNEU1RTS2hwRVZFc3o3a2lWLVpRRE53WHlsUWIzOVJiRmRRWEZoSllYdDAzRmVJd3ROWXV6UW1kdjRmMk9uQTVGdGIzeUswTnRMZ3NGYThPY3Ruc25EUFhOMW9w0gHKAUFVX3lxTE9QdDZDSF9HdkFvU0VVUjgzcEFsVWhYeGI1ekVEbGFEU0VTTEthc2JSaGJuaHQxX1NNM2x5OWt6N210a3lFOW43bkpQNUhfaWY4Y3cxWDVsWkMwekQwanpySkxQbUVmeEJJVWVTQ0NlOW9tZU04U3Y2aTZja3hHU1otZXd6VXFBMVQ2SzhibWszT21IWFhPd3V0X0NTbW0wRWZBTHFGQ1ZqRnRfUGhPZXF4UjVibEhfMFVUY2FPODVQeEc1UmM5UWV4RGc?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "InvestNews",
+      "data": "2026-12-18T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g12",
       "principal": false
     },
     {
@@ -976,28 +966,36 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g19",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g17",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
     },
     {
-      "titulo": "Raízen conclui recuperação extrajudicial após aumento de capital e renegociação de dívidas",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2hzNE5XTzBBcmI3bUUxRmR0WDJlbDB2dFdPSzJaZHYxbWdoUWFhenlnUVMtSkJBSU1YS0xoSERyMS14S3ZCVGtBdnhFTDNFQ1k1dnEtNDdhSnk0RjdfeGlGNjYtbHBBMHNEU1RTS2hwRVZFc3o3a2lWLVpRRE53WHlsUWIzOVJiRmRRWEZoSllYdDAzRmVJd3ROWXV6UW1kdjRmMk9uQTVGdGIzeUswTnRMZ3NGYThPY3Ruc25EUFhOMW9w0gHKAUFVX3lxTE9QdDZDSF9HdkFvU0VVUjgzcEFsVWhYeGI1ekVEbGFEU0VTTEthc2JSaGJuaHQxX1NNM2x5OWt6N210a3lFOW43bkpQNUhfaWY4Y3cxWDVsWkMwekQwanpySkxQbUVmeEJJVWVTQ0NlOW9tZU04U3Y2aTZja3hHU1otZXd6VXFBMVQ2SzhibWszT21IWFhPd3V0X0NTbW0wRWZBTHFGQ1ZqRnRfUGhPZXF4UjVibEhfMFVUY2FPODVQeEc1UmM5UWV4RGc?oc=5",
+      "titulo": "Raízen conclui recuperação extrajudicial e inicia nova fase após reestruturação da dívida",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWXlXZzJhMUFScVd6ZVpBMDhiaHFuRTNMMXB2TEtkWGM4bENBWjBzd1EzczNMMFI0bGhnYTk4N2hnOE9ZM045bU9jcHZaaTBabmVhRDI3TXBQM2VWOEJEQ1ZyMjdPR2Y4ZVY5T1Y1WFFhdnVCWkp3eVpzWS15bmpDMlR0UVNJdlgyMGdIWXZTeGM1QlVRWlVKVnB5VDY2YmlSY25yVE1RQ3JqTjlxUWlvYlFJWTUyb0NzaDBTRHlWMF9tV00?oc=5",
       "resumo": "",
       "resumoFonte": null,
-      "veiculo": "InvestNews",
+      "veiculo": "ADVFN",
       "data": "2026-12-18T08:00:00.000Z",
       "categoria": "mercado",
       "etiquetas": [
         "Extrajudicial"
       ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g13",
-      "principal": false
+      "pontuacao": 11,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g17",
+      "principal": true,
+      "cobertura": 3,
+      "tambemEm": [
+        "Revista RPA NEWS",
+        "Estadão"
+      ],
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
     },
     {
       "titulo": "STF esclarece que devedor contumaz não vai à falência automaticamente",
@@ -1011,8 +1009,8 @@
         "STF"
       ],
       "pontuacao": 11,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g24",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g23",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1032,7 +1030,7 @@
       ],
       "pontuacao": 12,
       "coletadoEm": "2026-12-17T16:17:39.494Z",
-      "grupo": "g18",
+      "grupo": "g22",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1041,6 +1039,25 @@
       "tambemEm": [
         "UOL Economia"
       ]
+    },
+    {
+      "titulo": "Raízen anuncia nova administração e avança em recuperação extrajudicial",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnpfUzdwNTF0X0YzSUlKdmUwdWdlZTFzeDd3Nml6dHBtWHJHUjFmMDlQdnN4aTA1YnBGSk9LRy04N2U0ejZ3ZjF5X041LUE3aGVxR0VUV1YwNlo2QTZJRW91ZG56ekh0SzNZN1lWT3J2bDhwUFJGNFJYM0NBck5QQ2lqbHR4eEQtTGZabjhQVG1PcHU2QWZXV1ZybWRBWThHbHE0R1Z6cnloOERPTDNQNFpmX2hMUQ?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "brasilagro.com.br",
+      "data": "2026-12-17T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g24",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
     },
     {
       "titulo": "Justiça homologa plano de recuperação extrajudicial da Belagrícola",
@@ -1055,53 +1072,13 @@
         "Extrajudicial"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g25",
-      "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Justiça homologa plano de recuperação extrajudicial da Belagrícola, com dívida de R$ 2,2 bilhões",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFRKVjhzaEdnb0hZaVU3bDdVOXdPR0I3LTBrbndzQ0NUeG4tcjMtc3lDcTVWSS15X18zZzQ4WUEtSU1LZjVEdHQ0WXVQYjFRTEpUZThkVHJQYVF5bW9DZG9xeEFJNDViOTZoWFNrLWxWT0ZNcHdzaFJsaS1uczJJdjdxMzZLR0xWUWJtVXhybzhCeHU4M3pHWF84OF82UjE1eGZOd3U2M2hyX2hYeklPMHVKcWNDcmtKQ05keXFuMy12TDZHZ2VRRk1NSEJ5SUFDTnc?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "WebTV Paracatu",
-      "data": "2026-12-17T08:00:00.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano",
-        "Extrajudicial"
-      ],
-      "pontuacao": 16,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g25",
       "principal": true,
-      "cobertura": 3,
+      "cobertura": 2,
       "tambemEm": [
-        "Money Times",
         "Globo Rural"
       ],
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Raízen anuncia nova administração e avança em recuperação extrajudicial",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnpfUzdwNTF0X0YzSUlKdmUwdWdlZTFzeDd3Nml6dHBtWHJHUjFmMDlQdnN4aTA1YnBGSk9LRy04N2U0ejZ3ZjF5X041LUE3aGVxR0VUV1YwNlo2QTZJRW91ZG56ekh0SzNZN1lWT3J2bDhwUFJGNFJYM0NBck5QQ2lqbHR4eEQtTGZabjhQVG1PcHU2QWZXV1ZybWRBWThHbHE0R1Z6cnloOERPTDNQNFpmX2hMUQ?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "brasilagro.com.br",
-      "data": "2026-12-17T07:39:49.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g26",
-      "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1117,7 +1094,7 @@
       "etiquetas": [],
       "pontuacao": 4,
       "coletadoEm": "2026-12-17T16:17:39.494Z",
-      "grupo": "g27",
+      "grupo": "g26",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1136,7 +1113,7 @@
       ],
       "pontuacao": 7,
       "coletadoEm": "2026-12-17T16:17:39.494Z",
-      "grupo": "g28",
+      "grupo": "g27",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1154,7 +1131,7 @@
         "Plano"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g25",
       "principal": false,
       "versaoResumo": 11,
@@ -1173,9 +1150,32 @@
         "Plano"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g28",
+      "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Casa & Vídeo e Le Biscuit: credores aprovam plano de recuperação judicial",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3dhdTA3cEVqdkw5bnRpRnlGaEY4T2RNTjdicVBPaUxjWG11ajlXdFY1Yi1renVrRnVJNXY3MTRnTlRVY0NlNE9FU0RFZllKMHdIUmFQRXFVX3M3YzBHQ18tQ0VTYVM1YWpwZkt0RVVSamktX04tRzVSUWZJMXJORHczdHdteWVXeGxiRmt2YTJUMVliZkFteUowTUNBdjA?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "BPMoney",
+      "data": "2026-12-16T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 17,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g29",
       "principal": true,
+      "cobertura": 2,
+      "tambemEm": [
+        "O GLOBO"
+      ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1193,8 +1193,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g26",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g24",
       "principal": true,
       "cobertura": 3,
       "tambemEm": [
@@ -1218,28 +1218,9 @@
         "Extrajudicial"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g26",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g24",
       "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Le Biscuit protocola versão atualizada do plano de recuperação judicial",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnNxVWlUZlh4cEN5Y1NISEtaVGtCM1F6bFhKbDk5emZmVnZZZkFvVWUxV3Rhdmw0MEtzWXZndk9LZWFhbFVKdW11LWZ3Sld3ZzJGdnBuWnE3OEpSaVNWSDQtelg4WGNvVHlUSEJoTEtFTkUtS3I5MXNfWWFwRjAzYVZqbnk2c0hkcWhLYmNDbl9WdlVDaWtzOEhNTnJGVkRBUnAzQWRSZWpDcURVYXk2eVIzNEhUYmpQWXRJMnVDSW54T0hJQ0NFZV9zTFU?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "UOL Economia",
-      "data": "2026-12-15T08:00:00.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano"
-      ],
-      "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g30",
-      "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1256,7 +1237,43 @@
         "Plano"
       ],
       "pontuacao": 17,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g29",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Com dívida de R$ 167 milhões, Grupo COT tem falência decretada pela Justiça",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVM1RFBsMzdvVHlQcWlWM0xZNGQxcFdMWDRnYUEzckpEU2l6RmVuNTJMSTFBMlc0cUVDX1FOUVdvVHZjQXJEdmpFRm5wc2RuNWRqbDNtV3VsQU5Pa2JrRVo5OW4tVnF4cUFYZ3luWnRKX0prU0g5WFpmaEx2bnVpM21YMWtWZDJGWjJ1YTh2dWtfcnJXSU9IWGVsNldxSXhDMUxnS2pyY2dTMkFwMTR6aXRQdm04YTg?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Farol da Bahia",
+      "data": "2026-12-15T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g30",
+      "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Le Biscuit protocola versão atualizada do plano de recuperação judicial",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnNxVWlUZlh4cEN5Y1NISEtaVGtCM1F6bFhKbDk5emZmVnZZZkFvVWUxV3Rhdmw0MEtzWXZndk9LZWFhbFVKdW11LWZ3Sld3ZzJGdnBuWnE3OEpSaVNWSDQtelg4WGNvVHlUSEJoTEtFTkUtS3I5MXNfWWFwRjAzYVZqbnk2c0hkcWhLYmNDbl9WdlVDaWtzOEhNTnJGVkRBUnAzQWRSZWpDcURVYXk2eVIzNEhUYmpQWXRJMnVDSW54T0hJQ0NFZV9zTFU?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "UOL Economia",
+      "data": "2026-12-15T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 14,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g31",
       "principal": true,
       "versaoResumo": 11,
@@ -1273,8 +1290,25 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g32",
+      "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Fato relevante Grupo Toky: assembleia contestada em meio à recuperação judicial",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclJTYU1zS2ZxZDV0ZUJzVldKMUJrdHZxN1RFSnZNaVp4WXp2c1dMN2ZCSkxiQ290T1ZabDh4RHQ0d0tRYmdOSW1qVWxTdTNJcUVfOUtlSVpmaDl4c3ZFbnp1UE90QkM2Zkh2X3pMUGZUNlliXzl0UldfYkl2d0lIZGN2RzcwUVlFcHlzS3RYaHNZV2o0WWhyZlYyaWpVdXRCYi1rWjBXTFFDNWZhTDZxbGdOdWtkaDVMODFjb1JxTUlXRDg?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "ativovirtual.com.br",
+      "data": "2026-12-10T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g33",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1290,8 +1324,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 9,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g33",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g34",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1309,26 +1343,7 @@
         "STF"
       ],
       "pontuacao": 11,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g34",
-      "principal": true,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Tarumã pede recuperação extrajudicial com dívida declarada de R$ 139 milhões",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWpKVWpzWlotTG9udHJ5VXQ3NTcwZjUySmpZOThlMkxueDBMQWg5OXZ1dVY4UXRJSWdSV3dhQkQ0UDFnNVozWXVidDBDNThibVFNdlpna1BIeTlyWndOd2NheTlQQTFmMVI0NHdpMDRhcVN5c0c0ZHExOHdhSDdGMUpWNEtjLUNuRGNVdkpEVUpWSkNORzRrSnRQZjhpYUtCNHFUbzgzeW50Vk1U?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Rádio Alto Uruguai",
-      "data": "2026-12-08T18:22:43.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g35",
       "principal": true,
       "versaoResumo": 11,
@@ -1364,8 +1379,25 @@
       "categoria": "falencias",
       "etiquetas": [],
       "pontuacao": 10,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g37",
+      "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Tradicional empresa de ônibus do Norte do Estado tem falência decretada",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0VETVF4dldTdmpHUE9zdGluM1E0QnJBRzBCOEVIcVpJYlNlemV5Qy1SM1dLaHRQVWNVRXRvdkFqeld0RkJIMDNwbXp4VVRBSFFrdnJwdHEtaEE2UkY2WHFoTzBRS3lRU2k1SFJjRWJkbjF0dWZ1ZzhiVi14c3pRQXhyS3puOFd4YURoUlRRTVFyQ0RNNWdkVjVIdHFVVDBheXl4aHZJTUVpMUpqXzRrX1lwbGlvODZsclI2QnhkRkVqTWlPSmpPSG4yZ0pTZFU?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Jornal do Comércio",
+      "data": "2026-12-07T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g38",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1381,8 +1413,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g38",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g39",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1401,8 +1433,29 @@
       ],
       "pontuacao": 20,
       "coletadoEm": "2026-12-04T18:44:24.823Z",
-      "grupo": "g39",
+      "grupo": "g40",
       "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Com dívida de R$ 140 milhões, empresa de ônibus Hélios tem falência decretada após 11 anos em recuperação",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ3IycEk3YnJpLWxFU2V6RGZEMFY4cHZhX3BuN2l3RmI2LU5WZFdaTHRFZGw1Y2VtZ1VMZExMRFRQNXFsS1J5SUlXZ3VjQk85bHQ5WDhsWGRKSFljNzM3UFBzR241SS05WHBmZUNzYzBWZERnMXJ5cHVZcTZfNURmM0xFWnhrOHFINVg2V1dqV3lJNmtzaldqM0lIaUZHVDZhOXVBdTExdjlqMTdhZlJLaldzMEQzSTJYYkpJUjVEX2hfNzlsakdGRHNRRmRaRjZIc2tDLVlLMzFncVYyekNr?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "O Popular",
+      "data": "2026-12-04T12:28:09.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g41",
+      "principal": true,
+      "cobertura": 2,
+      "tambemEm": [
+        "ND Mais"
+      ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1420,7 +1473,7 @@
       ],
       "pontuacao": 12,
       "coletadoEm": "2026-12-04T18:44:24.823Z",
-      "grupo": "g40",
+      "grupo": "g42",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1438,8 +1491,8 @@
         "AGC"
       ],
       "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g41",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g43",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1458,16 +1511,12 @@
       ],
       "pontuacao": 8,
       "coletadoEm": "2026-12-03T12:17:35.566Z",
-      "grupo": "g42",
+      "grupo": "g44",
       "principal": true,
-      "cobertura": 7,
+      "cobertura": 3,
       "tambemEm": [
         "InfoMoney",
-        "ISTOÉ DINHEIRO",
-        "Debate Jurídico",
-        "Seu Dinheiro",
-        "A Crítica de Campo Grande",
-        "Money Times"
+        "ISTOÉ DINHEIRO"
       ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1485,9 +1534,45 @@
         "Extrajudicial"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g44",
       "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Empresa gaúcha de ônibus que marcou gerações por 79 anos tem falência decretada na Justiça por R$ 140 milhões em dívidas; entenda falência da Hélios",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEdtNTRkbGZac0tNbUtxdlRNbWFXMHlneUhkMmVGUEtIc2xETTQ2WkZKTkFyVkVtWlgyVGJJbVo1SVZfUVpQQlVIaXFtc0NidHQ1dzU0VGIyYlJzMFFPbmxTVGdPS2d3ZGhPR1hrNEdJcnY5TnB6Ym1KVWxxdFo4Ql9zTWZYdXRjMVR6Sm9jR3cwY2M?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "ND Mais",
+      "data": "2026-12-03T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g41",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "OAB assegura no STF o contraditório antes da falência do devedor contumaz",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTJLOXlydEtLUjNOcGtFd1doM1NuSFJIcWs3M1lueVM1WXp1ZFl3LXRlZWpZd0t5QlNwZnJ6Z3Z3cVlVZlZVYVc0MUZaM0l4M2c4c29VLUlpNU1BYzhpV2dLc2xwV3dzLVZFMEFwU3Z5RGkyZmVzNE9rMkc5ZXczYlZLSkREYjRVX0ppc3EtT1ZMTHBndFhQcWlUVmVadmZQMlRPMTVQZlo1djg?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Jurinews",
+      "data": "2026-12-03T08:00:00.000Z",
+      "categoria": "jurisprudencia",
+      "etiquetas": [
+        "STF"
+      ],
+      "pontuacao": 11,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g45",
+      "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1504,8 +1589,8 @@
         "STF"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g43",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g46",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1523,47 +1608,9 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
-      "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial para renegociar R$ 88 milhões em dívidas",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPay1sYVM3LWdMZmxQeE10SkdZV2l0ZjlfakM4YTVaOHpMbXJSMnVRd1NSb2hvSGlKMEpQb2hOTnB1WG03U2VqQ1N5OEJBRDgwOHZnS1l5aHB2b0pqalNoLXVEdXgwYUJRU2gwR2lxMG5uRFBJY3FUdXl2dkNfZjRBZ0dUNWRweG03RlFBZzdyYWw3Q2E4WnZYTTVNc05JRVZpQ1RVWk1VSVRxZkU1dDlGY1dQMVI0UURCX1ZxaEh5dUgtWlcxcUM4?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Debate Jurídico",
-      "data": "2026-12-03T08:00:00.000Z",
-      "categoria": "novas-rjs",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
-      "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "OAB assegura no STF o contraditório antes da falência do devedor contumaz",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG11dVJxUFcxcnViRmlzR0l5aE5FVlg2cTRsSExiSVNFaWhoQ1IzSmxDMklJYlRVNWZNb1JMcV9VYXB4TFQ4QzFsM1ZnamxFODNVc1dYMWZvWkFYc3ExUHVJUVByQVpDSEVYVGd0Uk9qNUZJYnhSckpiVk1vWEtBQlhWMFFhWGxzRlFxeVQ4ejlUTWttSXB1VmsxaGRnX1hSXzVsc1lCbzJZcWl1QkZz?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "OAB",
-      "data": "2026-12-02T08:00:00.000Z",
-      "categoria": "jurisprudencia",
-      "etiquetas": [
-        "STF"
-      ],
-      "pontuacao": 11,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g44",
-      "principal": true,
+      "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1580,8 +1627,8 @@
         "STF"
       ],
       "pontuacao": 11,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g45",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g47",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1589,7 +1636,7 @@
     },
     {
       "titulo": "TJRJ extingue recuperação extrajudicial da Unimed Ferj",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZk1GUURJNXZRVExzLTU2UXNoRUpWSmpHUVdod2ZiSjdvZ0xUbWk2c0lJOGNjNUdjZ2RaS3RRVTJzVXlWMUlEbnMxR1V4ZEN3N3hRNkdxXy1TZVF5OWVfbFd3UmFlYzNrMlIwVm02eTFRT0FiZnRnOHNLX0lia1RZbTV5NDVJcHVSYUwwVDNqeEtrbkQtems3Ukl4LVZITnJPMXpJRFRVeWJ4MGpXSWNqajhiSEtGU0V30gHHAUFVX3lxTFBMQW1kUHAyTHJfekFnQWVBaFI5WFp5RklYMFdhZ3AwYmFxbHlpNkFSdmFTaU9memV4Njh3eDNabGFoRlRDTFBpQncxUl9CNkhfbmNqX2pVRFQ0eXhIeHIxV1RWcFBXTWNaMzV6eW16cW1NMW00em1fWXhCVkxNZ1hyN0txYTlncDhTSnZGdzZ2ZzcySXN5ZHdONDhNdXpZVlN4czNrWDdMX0RJQVdDU1p3YU5MbHhhRFVEdXIyb1BaOUVUb3QtN3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZk1GUURJNXZRVExzLTU2UXNoRUpWSmpHUVdod2ZiSjdvZ0xUbWk2c0lJOGNjNUdjZ2RaS3RRVTJzVXlWMUlEbnMxR1V4ZEN3N3hRNkdxXy1TZVF5OWVfbFd3UmFlYzNrMlIwVm02eTFRT0FiZnRnOHNLX0lia1RZbTV5NDVJcHVSYUwwVDNqeEtrbkQtems3Ukl4LVZITnJPMXpJRFRVeWJ4MGpXSWNqajhiSEtGU0V3?oc=5",
       "resumo": "",
       "resumoFonte": null,
       "veiculo": "O GLOBO",
@@ -1599,60 +1646,12 @@
         "Extrajudicial"
       ],
       "pontuacao": 9,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g46",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g48",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
-    },
-    {
-      "titulo": "Uma garrafa não comporta tudo: o pedido de recuperação extrajudicial do Grupo Dolly",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1dfVHZ0ZnVWbG5uUTF4WlgxTzJfTkR3SGF2b0R4LUZINFluaV9NRWlyeUE2dlUxcU80OUV6bDN6bmNid1RaWkMzcmV6cmd0UTNGSVNvTzBqU2lEVXFqeGZYaEFybVVONHZmTkVobWwydlNqQUFJUi0tVlZ4azY3Y2pTYXowbmVyZzFzMlhjb3BxRXVwMEI0TXVKQTBCc09lamVvcDk4V2t2RTR5ME9RbkxnbU9xank0ZDl2cjBzd1hFenliWnBVcWpB?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Seu Dinheiro",
-      "data": "2026-12-02T08:00:00.000Z",
-      "categoria": "novas-rjs",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
-      "principal": false
-    },
-    {
-      "titulo": "Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88,6 milhões em dívidas",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmxpWjd6SGkwelRLcTFLVC0wVDFVY3Rna3pTZXUwREx3ZWowbkU5TEQ3Y25QUzZUZDJCZFE3LWpvZjJicnZlWElSSnJ4OExmNU5sVWFicHhoWk1DSVkxcE41N1ZzYVNlZHFkWTM2bmFETnhDVUk1N3I0Xy1ZLXd2NDVtYU43XzNic0x5QmVKMTQ1aWhMSVg0QWFnakxIVDlsUnkxY082VGFUS3JKMDJYaWFETGk?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "A Crítica de Campo Grande",
-      "data": "2026-12-02T08:00:00.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
-      "principal": false
-    },
-    {
-      "titulo": "Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88 milhões",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUC0taDFFRnZnOVhCSjhva2dCSGJQMEFaam1DNnlXVDJwSXRUc0dOanViRmE0MDVHVlctbU1Wenk3T2VSa1FCSWtyNWVUbWgzcHNDek1YN1ZRM2syemo4Y2xjSTJzc3R5c1AtdWZSZGJPenhhM1RrWUFkaWVQUFNHdnNGeFR4b05Zb2pwZWhxSUhNbENQNXZBVXZFVk1qRDIxY0ZMdA?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Money Times",
-      "data": "2026-12-02T08:00:00.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g42",
-      "principal": false
     },
     {
       "titulo": "MPSP pede falência do Grupo Fictor e diz que plano de reestruturação é ‘aberração jurídica e econômica’",
@@ -1667,23 +1666,7 @@
       ],
       "pontuacao": 16,
       "coletadoEm": "2026-12-02T07:33:49.395Z",
-      "grupo": "g47",
-      "principal": false
-    },
-    {
-      "titulo": "Fictor protocola versão final do plano de recuperação judicial",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXBCZnRkSmUtMGpyWmJzMnh3UjRyaVlvR1RKaWlRUzdjNmJaT1NTWEV2eTE2eW5hYzRwVlFneEIyM3c4dHFDb2NBY2JneHRJenlEU1lHaEEyTkpjODFVR1hkWFB6akJEVWp6blNxNy1EN2VLb1lrWlNJa2dXZ2FvRXkzVVl5T04xNGdidFFCNjkyRDhpR3daM19xLWJqdw?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "Vero Notícias",
-      "data": "2026-12-01T22:03:53.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Plano"
-      ],
-      "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g47",
+      "grupo": "g49",
       "principal": false
     },
     {
@@ -1698,8 +1681,8 @@
         "STJ"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g48",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g50",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1718,8 +1701,24 @@
         "Administrador judicial"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g47",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g49",
+      "principal": false
+    },
+    {
+      "titulo": "Fictor protocola versão final do plano de recuperação judicial",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXBCZnRkSmUtMGpyWmJzMnh3UjRyaVlvR1RKaWlRUzdjNmJaT1NTWEV2eTE2eW5hYzRwVlFneEIyM3c4dHFDb2NBY2JneHRJenlEU1lHaEEyTkpjODFVR1hkWFB6akJEVWp6blNxNy1EN2VLb1lrWlNJa2dXZ2FvRXkzVVl5T04xNGdidFFCNjkyRDhpR3daM19xLWJqdw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Vero Notícias",
+      "data": "2026-12-01T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Plano"
+      ],
+      "pontuacao": 14,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g49",
       "principal": false
     },
     {
@@ -1735,7 +1734,7 @@
       ],
       "pontuacao": 20,
       "coletadoEm": "2026-11-30T23:07:35.652Z",
-      "grupo": "g49",
+      "grupo": "g51",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -1759,13 +1758,13 @@
       ],
       "pontuacao": 20,
       "coletadoEm": "2026-11-30T23:07:35.652Z",
-      "grupo": "g47",
+      "grupo": "g49",
       "principal": true,
       "cobertura": 4,
       "tambemEm": [
         "Valor Econômico",
-        "Vero Notícias",
-        "Times Brasil | CNBC"
+        "Times Brasil | CNBC",
+        "Vero Notícias"
       ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1783,8 +1782,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g49",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g51",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1802,8 +1801,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 9,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g50",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g52",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1820,7 +1819,7 @@
       "etiquetas": [],
       "pontuacao": 10,
       "coletadoEm": "2026-11-27T19:21:04.939Z",
-      "grupo": "g51",
+      "grupo": "g53",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1838,9 +1837,35 @@
         "STJ"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g52",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g54",
       "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Com dívidas superiores a R$ 150 milhões, Maré Mansa tem falência decretada pela Justiça do RN",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHB3dG5GM1Z1Mnd0R2xPSlVxMjhNVEZwZVpWbkRhcE00ZlZ0aHdvaG10Snh3dnNvRGctdU1EZ3FUZ3NLZ3lEVU0xU3VuQmRtSVJIVWZpd0NzbV9FYWtkbFV3cWZnbU9MT3ZIYjlIUVVkUWNtMDAxczFfNGhyZUJ6OFhEbFluNGNrWEc0a1N5dXdiOG5TVmg5NkNMeGExQUZGRU1kbGFFdHNsSVEyZ3lCYkFVNjZQeE1XLVZ4WQ?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "O Potiguar",
+      "data": "2026-11-26T17:07:29.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": true,
+      "cobertura": 7,
+      "tambemEm": [
+        "Agora RN",
+        "G1",
+        "NOVO Notícias",
+        "Blog de Daltro Emerenciano",
+        "Blog do Ismael Medeiros",
+        "Blog do Gustavo Negreiros"
+      ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -1856,7 +1881,7 @@
       "etiquetas": [],
       "pontuacao": 19,
       "coletadoEm": "2026-11-26T19:25:22.129Z",
-      "grupo": "g53",
+      "grupo": "g56",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1865,6 +1890,96 @@
       "tambemEm": [
         "Times Brasil | CNBC"
       ]
+    },
+    {
+      "titulo": "Maré Mansa tem falência decretada em Currais Novos",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNVVZVWExabjFXaVFjT29DT25leVI4VWlDSlJwcXNzaVNDdVo2aVlidTZWRXF2RlZGYmVJN0prbzlITzh0bjI2LXhTM3pzX281WC1JQUVCWmFXYWN3ZUhVMjlDb3ZqVF9NaFpCR1Z4eUxxakJPSDZUQXVB?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Agora RN",
+      "data": "2026-11-26T15:43:53.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Rede Maré Mansa tem falência decretada",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmtMNFZldGVyVFZSSDQ5eV9pSWZlQ1c3VTdieFd2OGpRWVVOVkVPRXgyMnJXQURPdTlLSlpsRzUwVi1ob1kxQlpnZ1FKNEp0a1dUdDRiczNZY19GY0JuRXJBVkRWRkRVUS11cnVha3NDSVpKeFhZUmp0YlMwTXhacnBybDNGcGlJUG9adUl2T2lwQkN3Qk41a0pQUnRvN3pTemgxY2RvdnRaS1E1aHhoZnM5MGRHWnNfdnZsY2FLWF9fZ9IB0AFBVV95cUxNazNyczJMeTdCeE91Qkp3TDN2c0VqZ0NfMzBnS1hqcFlxY3h4X29Bb054MGIzd3Jad3ZSR0FxaFNvZWwzSUNiRXduTldwNllhM0tPTXRZYm1RcHFvT3RsTDlZY1V1LVZCSkZsMlhURFMyb21WWm00c3hBZ20wZ2duQlJ6bGUtY1ZfNHc3aTR6dHlnZEY5MTdKQ0dYalJxY2IxUTVpY0N4MEwyajRnbUxCQWozRmhHM2I3alZzdk1HUExVMWthbTdqR0V2cW1wTXEw?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "G1",
+      "data": "2026-11-26T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Maré Mansa tem falência decretada e lojas lacradas por dívida de R$ 150 milhões no RN",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGR4WlgzTVY4cVdHY0xHcl9zQ2VUYXBBYkRya25iMktTVXphRE1PRlUzZXJySVBzSjJ4REJMcjdyUUZ3eVBtNzN3b2dZZllRQjEyMXdLTjNGLU0xSm5XUk8xOUlnU0xsazlxZkxaQUt3d0tjWHY0NXRpTzBqRnlNTXhmT0RjQ3doVzJ3SGFxeWQybWpRV0JwQUJEMG9pb2pmZUUzOUFrakpxUVh2VlZjeDE1OA?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "NOVO Notícias",
+      "data": "2026-11-26T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false
+    },
+    {
+      "titulo": "Com dívida de R$ 150 milhões, Maré Mansa tem falência decretada e lojas serão fechadas por decisão judicial",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHdjd2ZBSzRCTEo3WHpRT1cxUnd1b21Beks4akVITUlCR1RyQUtheFIyUFhqQW1VdTVUSG1YZVFpUzZudnctUkowSDNRa05LcXk5Ukg3cDBsbnJrQkoxZTlsWUljcEY5eWtrQ2tTdzN2WWRScldOMlROVmgwMjhJbml6TVA2OGl6X040bHIwTnI3RnlqNi1GVHpyQndqOTAtWXp1X1NzSU8yWkFvS1dsSGw5M1JTZERIRVI2UGYyOEp5THBHVEtSdXNxUzBtV0FFZDFkVzd0aFkwd0RWdWNNOTduZG4tSEs4a0RhRmp3?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Blog de Daltro Emerenciano",
+      "data": "2026-11-26T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false
+    },
+    {
+      "titulo": "Fundada em Currais Novos, rede Maré Mansa tem falência decretada pela Justiça",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJ4YXNNU2kyTEVscG1kTzgwMGdoUVVvZW1MR3dWYzdxVWEtWndlM1dpc1YwSjR1bVdEZ0ZPQVFWZnFRQng4MnlpVjBnazFjVGhhLVdudWFxaG5pYmlNWTloMmplUkFVUENwNmw0OVlFVjItd2VmcVRza0JCVkRCTjlmOGdDYTBPSFhkNGVYRlBZVFZCbnlISkFKR2g5R0tKN3FMU0p3Y002MUE?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Blog do Ismael Medeiros",
+      "data": "2026-11-26T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false
+    },
+    {
+      "titulo": "Maré Móveis remonta origem e trajetória de independência empresarial após notícia da decretação de falência da Rede Maré Mansa",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ2lzT3hiSTZ6NlJkMmJzd0txQXFkSFhlUkNublFvejBGZlZRaUFjZUVUMEtrNVMtT2dhNzRIR0o0NWFUS3E5UGFvelRmTURxVWVRajEyTXFwTWFCbnh1aFJWVEJQRjhpYmhXb0VzZUhKaXNCX2k0bUZRR0haWXpySU5BRWdtMm0yeG5uSVpJTVJPMmo4MlpSYVk5V1R4Y0ZaVno0RVdVbVlFTEJlMFVveHpuVHc5MlRGbW9TYTVaUTVic08yc3FxZHlRTm02UlFucVo4QUM2azlMbUtGcE1TOU9GOWhhb09Hd2FPOU5kMk9LZ1VsTkE1UU02dlBGcFVDaWRLR3k3VQ?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Blog do Gustavo Negreiros",
+      "data": "2026-11-26T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 13,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g55",
+      "principal": false
     },
     {
       "titulo": "Santa Cruz: Justiça autoriza venda da SAF e reconhece aprovação do plano de Recuperação Judicial",
@@ -1878,8 +1993,8 @@
         "Plano"
       ],
       "pontuacao": 20,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g54",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g57",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1898,7 +2013,7 @@
       ],
       "pontuacao": 12,
       "coletadoEm": "2026-11-25T19:45:42.185Z",
-      "grupo": "g55",
+      "grupo": "g58",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -1921,7 +2036,7 @@
       ],
       "pontuacao": 11,
       "coletadoEm": "2026-11-25T19:45:42.185Z",
-      "grupo": "g56",
+      "grupo": "g59",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1937,8 +2052,8 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g57",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g60",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -1958,8 +2073,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 4,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g58",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g61",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1975,8 +2090,8 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g57",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g60",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -1994,8 +2109,8 @@
         "Plano"
       ],
       "pontuacao": 9,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g59",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g62",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2011,8 +2126,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 4,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g55",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g58",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2030,8 +2145,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g60",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g63",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2047,8 +2162,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g61",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g64",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2065,7 +2180,7 @@
       "etiquetas": [],
       "pontuacao": 24,
       "coletadoEm": "2026-11-22T17:37:35.785Z",
-      "grupo": "g62",
+      "grupo": "g65",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2083,8 +2198,8 @@
         "Plano"
       ],
       "pontuacao": 17,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g63",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g66",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2101,7 +2216,7 @@
       "etiquetas": [],
       "pontuacao": 12,
       "coletadoEm": "2026-11-19T18:52:51.048Z",
-      "grupo": "g64",
+      "grupo": "g67",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -2123,8 +2238,25 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g65",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g68",
+      "principal": true,
+      "versaoResumo": 11,
+      "provedorTentado": "gemini",
+      "tentativasModelo": 0
+    },
+    {
+      "titulo": "Fábrica têxtil tem falência decretada e é lacrada pela Justiça um ano após pedir recuperação",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdHpMd3ptN19UTThUNE5qNTllYWQzUk5mc3FJM21wcmRVak1wUHFScG1lVHF4MzlvRnRJcWFNcGRzMEFydjg3M0xDaC1qX19wWVYzT1NqaUNnNnpGZ25hYjZWRTVQOXV1N2VHNFEzc29KRFozdVIyQXBZN0JfVGd2OGp2cU9mYmNVTjBnQ1NaMnJEdHU0RmRRZDNybjVNUmhheFlaZGdMMWhDTEE5TWMzQk56M3h1NXY0RnR4Rm9yZUcycUlhY3k0Wl9vSlRrUUd3X0M2YVBsX2Y?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "Brasil 247",
+      "data": "2026-11-18T08:00:00.000Z",
+      "categoria": "falencias",
+      "etiquetas": [],
+      "pontuacao": 20,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g69",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2142,8 +2274,8 @@
         "STJ"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g66",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g70",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2165,7 +2297,7 @@
       ],
       "pontuacao": 32,
       "coletadoEm": "2026-11-17T18:57:09.719Z",
-      "grupo": "g67",
+      "grupo": "g71",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2181,8 +2313,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g68",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g72",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2200,8 +2332,8 @@
         "Plano"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g69",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g73",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2219,8 +2351,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g70",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g74",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2238,8 +2370,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g71",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g75",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2256,7 +2388,7 @@
       "etiquetas": [],
       "pontuacao": 4,
       "coletadoEm": "2026-11-16T20:00:06.023Z",
-      "grupo": "g72",
+      "grupo": "g76",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2272,8 +2404,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 8,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g73",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g77",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2291,8 +2423,8 @@
         "STJ"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g74",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g78",
       "principal": true,
       "cobertura": 2,
       "tambemEm": [
@@ -2314,8 +2446,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g75",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g79",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2335,8 +2467,8 @@
         "AGC"
       ],
       "pontuacao": 18,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g76",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g80",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2354,8 +2486,8 @@
         "STJ"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g77",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g81",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2373,28 +2505,9 @@
         "STJ"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g74",
-      "principal": false,
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 0
-    },
-    {
-      "titulo": "STJ derruba efeitos da falência do frigorífico Balbinos e impõe revés à decisão da Justiça de MS",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOW9pOFBvRzVrZVRDWmN1QzZuMEVxRmpLX0lkUjdTRGZvU1B5d3ZmREtxOGcwYncyUjY5ekNFMVVPVEkzcGRsSDA4bDdkWFAtb0dkSUpwV2lnWUptdVhzMHRGZ1kyZ2kxbnExYnhJX3o4VE5vTU4yamp5akFUaGc5UkpPWHJveTVZcWhZaGxsVGpiT2U5V0xxSVVUTWNvUQ?oc=5",
-      "resumo": "",
-      "resumoFonte": null,
-      "veiculo": "A Crítica de Campo Grande",
-      "data": "2026-11-10T08:00:00.000Z",
-      "categoria": "jurisprudencia",
-      "etiquetas": [
-        "STJ"
-      ],
-      "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
       "grupo": "g78",
-      "principal": true,
+      "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -2411,8 +2524,8 @@
         "STJ"
       ],
       "pontuacao": 17,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g79",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g82",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2430,8 +2543,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g80",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g83",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2447,8 +2560,8 @@
       "categoria": "mercado",
       "etiquetas": [],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g81",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g84",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2466,8 +2579,8 @@
         "STJ"
       ],
       "pontuacao": 17,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g82",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g85",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2486,8 +2599,8 @@
         "Crédito trabalhista"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g83",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g86",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2505,8 +2618,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g84",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g87",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2525,8 +2638,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 14,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g85",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g88",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2545,13 +2658,15 @@
       ],
       "pontuacao": 22,
       "coletadoEm": "2026-11-04T17:45:43.607Z",
-      "grupo": "g84",
+      "grupo": "g87",
       "principal": true,
-      "cobertura": 4,
+      "cobertura": 6,
       "tambemEm": [
         "Agência iNFRA",
         "NeoFeed",
-        "Estadão"
+        "Estadão",
+        "CNN Brasil",
+        "UOL Economia"
       ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2571,7 +2686,7 @@
       ],
       "pontuacao": 22,
       "coletadoEm": "2026-11-04T17:45:43.607Z",
-      "grupo": "g84",
+      "grupo": "g87",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2589,8 +2704,8 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g84",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g87",
       "principal": false
     },
     {
@@ -2605,12 +2720,44 @@
         "Extrajudicial"
       ],
       "pontuacao": 5,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g86",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g89",
       "principal": false,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
+    },
+    {
+      "titulo": "Aeris entra com pedido de recuperação extrajudicial com dívida de R$ 1,5 bi",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXhFdFpRRklWZjhBZXVuMG5IbVpvQ295YlFTYjNsMk5ZVUNlbDNCWGVaMk5CSEhISHRxc0ZvcXFFbldiVFlVcllOTWFEZUVfbGgwSFd3SmxNa2lfUElJS19uakpMdV81b0tBVzdISl9mSFcwQXZudmhLakxYUWJqQ0pxVm9lVEdIYnBib2FqMURNRF9ZQWdNWnA3cVQ4NlBHeXpTOEFuWlpOLUQyeFE?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "CNN Brasil",
+      "data": "2026-11-04T08:00:00.000Z",
+      "categoria": "novas-rjs",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 13,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g87",
+      "principal": false
+    },
+    {
+      "titulo": "Aeris pede recuperação extrajudicial de R$ 1,52 bilhão",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGFrcFFYSHdmU2JCTkluNjZhc2xlTmZlZ180cW5fd0xzUDZQdFktQk44VzVlN00tV3NoSHBOUHZjRzFjRlRTUWJTZ282ampnZ1dYZ0ZYT1l4V3FqRGo3S2l6UFlHWU15MERuZTRDbURrdWMtUUJReV9NRGFvQW9uMmxDYlNTTDJMNFFaakRCSUttNDJVSjVBMmFNYkVCaWNydi1IYXRFQm9qNHpXUTAzMUVfSQ?oc=5",
+      "resumo": "",
+      "resumoFonte": null,
+      "veiculo": "UOL Economia",
+      "data": "2026-11-04T08:00:00.000Z",
+      "categoria": "mercado",
+      "etiquetas": [
+        "Extrajudicial"
+      ],
+      "pontuacao": 5,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g87",
+      "principal": false
     },
     {
       "titulo": "STJ analisa venda de unidade industrial de abate antes da falência",
@@ -2624,8 +2771,8 @@
         "STJ"
       ],
       "pontuacao": 12,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g87",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g90",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
@@ -2643,9 +2790,13 @@
         "Extrajudicial"
       ],
       "pontuacao": 13,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g86",
-      "principal": false,
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g89",
+      "principal": true,
+      "cobertura": 2,
+      "tambemEm": [
+        "E-Commerce Brasil"
+      ],
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
@@ -2660,36 +2811,12 @@
       "categoria": "novas-rjs",
       "etiquetas": [],
       "pontuacao": 7,
-      "coletadoEm": "2026-12-30T20:46:11.766Z",
-      "grupo": "g88",
+      "coletadoEm": "2026-12-31T17:42:40.265Z",
+      "grupo": "g91",
       "principal": true,
       "versaoResumo": 11,
       "provedorTentado": "gemini",
       "tentativasModelo": 0
-    },
-    {
-      "titulo": "Chilli Beans pede recuperação extrajudicial para renegociar R$ 340 milhões em dívidas",
-      "link": "https://www.moneytimes.com.br/chilli-beans-pede-recuperacao-extrajudicial-para-renegociar-r-340-milhoes-em-dividas-lmrs/",
-      "resumo": "A Chilli Beans pretende renegociar R$ 340 milhões em dívidas com bancos por meio de um processo de recuperação extrajudicial . A proposta da rede de óculos e relógios prevê a entrada de até R$ 50 milhões em novos recursos, provenientes dos próprios credores, para dar suporte à reorganização financeira.",
-      "resumoFonte": "texto da matéria",
-      "veiculo": "Money Times",
-      "data": "2026-11-01T11:11:16.000Z",
-      "categoria": "mercado",
-      "etiquetas": [
-        "Extrajudicial"
-      ],
-      "pontuacao": 8,
-      "coletadoEm": "2026-11-01T16:35:18.008Z",
-      "grupo": "g86",
-      "principal": true,
-      "cobertura": 3,
-      "tambemEm": [
-        "E-Commerce Brasil",
-        "Consultor Jurídico"
-      ],
-      "versaoResumo": 11,
-      "provedorTentado": "gemini",
-      "tentativasModelo": 3
     }
   ]
 }
